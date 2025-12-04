@@ -1,5 +1,7 @@
+a "Virtual Stylist" app that solves the "I don't know what to wear with this" problem. Let me upload a photo of one specific item (e.g., a difficult-to-match patterned skirt). The AI should analyze its color palette and style, then generate 3 complete, distinct outfit options (Casual, Business, Night Out) featuring that item. It should visualize these as clean "flat-lay" style images so I can see exactly how the pieces work together.
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1059" height="658" alt="image" src="https://github.com/user-attachments/assets/cbf38441-b117-43b2-a689-6bcf4219a23b" />
+
 </div>
 
 # Run and deploy your AI Studio app
