@@ -1,0 +1,5 @@
+{
+  "name": "NanoStyle - AI Virtual Stylist",
+  "description": "A Gemini-powered virtual stylist that builds outfits around your favorite items. Upload a piece, get styled, and edit with natural language.",
+  "requestFramePermissions": []
+}
